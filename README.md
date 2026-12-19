@@ -11,6 +11,7 @@ Guiones de procesamiento de lenguaje natural que convierten 260 resoluciones de 
 | Año | 2021 |
 | Repositorios del trabajo | [C27-AplicativoTesis](https://github.com/cardel-trabajos-de-grado/C27-AplicativoTesis) (aplicación web), [C27-PLNTesis](https://github.com/cardel-trabajos-de-grado/C27-PLNTesis) (procesamiento de los textos y modelos), [C27-Sistema-de-recomendacion-resoluciones-univalle](https://github.com/cardel-trabajos-de-grado/C27-Sistema-de-recomendacion-resoluciones-univalle) (experimentos iniciales) |
 | Repositorio original | [mateo9516/PLNTesis](https://github.com/mateo9516/PLNTesis) |
+| Versión en línea | https://cardel-trabajos-de-grado.github.io/C27-resoluciones-web/ |
 
 ## De qué trata
 
